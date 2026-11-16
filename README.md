@@ -40,10 +40,10 @@ Dokumentasi dibuat menggunakan **Markdown** agar laporan dapat dibaca langsung m
 | **01** | Git dan GitHub          |      ✅ Selesai     | [📖 Modul 01](./01/)       |
 | **02** | Komunikasi Antar Proses |      ✅ Selesai     | [📖 Modul 02](./02/)       |
 | **03** | Praktikum Minggu 03     |      ✅ Selesai     | [📖 Modul 03](./03/)       |
-| **04** | Praktikum Minggu 04     | ⏳ Belum dikerjakan | [📖 Modul 04](./04/)       |
-| **05** | Praktikum Minggu 05     | ⏳ Belum dikerjakan | [📖 Modul 05](./05/)       |
-| **06** | Praktikum Minggu 06     | ⏳ Belum dikerjakan | [📖 Modul 06](./06/)       |
-| **07** | Praktikum Minggu 07     | ⏳ Belum dikerjakan | [📖 Modul 07](./07/)       |
+| **04** | Praktikum Minggu 04     |      ✅ Selesai     | [📖 Modul 04](./04/)       |
+| **05** | Praktikum Minggu 05     |      ✅ Selesai     | [📖 Modul 05](./05/)       |
+| **06** | Praktikum Minggu 06     |      ✅ Selesai     | [📖 Modul 06](./06/)       |
+| **07** | Praktikum Minggu 07     |      ✅ Selesai     | [📖 Modul 07](./07/)       |
 | **08** | Praktikum Minggu 08     | ⏳ Belum dikerjakan | [📖 Modul 08](./08/)       |
 | **09** | Praktikum Minggu 09     | ⏳ Belum dikerjakan | [📖 Modul 09](./09/)       |
 | **10** | Praktikum Minggu 10     | ⏳ Belum dikerjakan | [📖 Modul 10](./10/)       |
@@ -195,10 +195,10 @@ Progress repository akan diperbarui setiap kali sebuah modul selesai dikerjakan.
 Modul 01  ████████████████████  100%
 Modul 02  ████████████████████  100%
 Modul 03  ████████████████████  100%
-Modul 04  ░░░░░░░░░░░░░░░░░░░░    0%
-Modul 05  ░░░░░░░░░░░░░░░░░░░░    0%
-Modul 06  ░░░░░░░░░░░░░░░░░░░░    0%
-Modul 07  ░░░░░░░░░░░░░░░░░░░░    0%
+Modul 04  ████████████████████  100%
+Modul 05  ████████████████████  100%
+Modul 06  ████████████████████  100%
+Modul 07  ████████████████████  100%
 Modul 08  ░░░░░░░░░░░░░░░░░░░░    0%
 Modul 09  ░░░░░░░░░░░░░░░░░░░░    0%
 Modul 10  ░░░░░░░░░░░░░░░░░░░░    0%
