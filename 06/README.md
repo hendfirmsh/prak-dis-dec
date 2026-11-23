@@ -554,7 +554,7 @@ Periksa direktori yang telah dibuat:
 hdfs dfs -ls /user/whoami
 ```
 
-<img src="images/18.png" width="700">
+<img src="images/18.png" width="700">git status
 
 Penjelasan: perintah `hdfs dfs -mkdir -p` digunakan untuk membuat direktori pada HDFS. Direktori `datasets` dibuat sebagai lokasi penyimpanan file CSV yang akan digunakan pada tugas praktikum.
 
