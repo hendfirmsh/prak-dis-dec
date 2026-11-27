@@ -1,0 +1,6 @@
+# Python environments
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
